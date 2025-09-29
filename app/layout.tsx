@@ -10,7 +10,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "Product Data Explorer - World of Books",
+  title: "World of Books",
   description:
     "Explore and discover books from the World of Books collection with our comprehensive product data platform.",
   keywords: ["books", "world of books", "product data", "book explorer", "literature"],
